@@ -14,8 +14,6 @@ If an animation does not have a corresponding entry in the dictionary (the name 
 
 ## Offsets
 
-# Intro
-
 Not every animation is going to have to the player start at the same relative position within the animation
 
 For example, some might have the player starting at the left side and moving to the right or vice versa
