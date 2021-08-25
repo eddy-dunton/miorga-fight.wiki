@@ -1,7 +1,5 @@
 # Intro
 
-//Intro?
-
 Each animation has a corresponding animation data resource stored within the player's `animate_sprite` node in a dictionary called `data`
 
 # Defaults
@@ -10,7 +8,19 @@ If an animation does not have a corresponding entry in the dictionary (the name 
 
 # Creating animation data
 
+Animation data is stored in files with the following path: `/resources/animations/<player name>/<animation name>.tres`
+
+Once a new resource (this has to done within the engine) is created the AnimationData script must be attached to it: `/src/MiorgaFight/Player/AnimationData.cs`
+
+The project may then need to be run at least once in order to get the attributes to appear
+
+Now when the file is selected in a editor an attributes pane should appear, allowing you to change the values associated with that animation
+
 # Registering animation data into the dictionary
+
+This file then has to be registered with the character's dictionary, so that the player animation node knows to associate it with a specific animation
+
+In order to do this goto the `animate_sprite` node in the correct character and add a new key / value pair where the key is the name of the animation (as it appears at the bottom in the sprites tab), as a `string`. Then set the value to be an `object` and drag to the animation's `.tres` file into the value box. Make sure you press the add key / value pair buttom
 
 # Offsets
 
