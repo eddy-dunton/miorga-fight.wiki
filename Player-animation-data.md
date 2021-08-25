@@ -4,15 +4,15 @@
 
 Each animation has a corresponding animation data resource stored within the player's `animate_sprite` node in a dictionary called `data`
 
-## Defaults
+# Defaults
 
 If an animation does not have a corresponding entry in the dictionary (the name of the animation must be the same as a key in the dictionary) then the dictionary will be searched for a entry with the key default. (If one of these is not found then the game generates an effectively empty animation data resource to use as default, although there is no need to worry about this)
 
-## Creating animation data
+# Creating animation data
 
-## Registering animation data into the dictionary
+# Registering animation data into the dictionary
 
-## Offsets
+# Offsets
 
 Not every animation is going to have to the player start at the same relative position within the animation
 
