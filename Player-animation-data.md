@@ -33,3 +33,15 @@ However, if the player's sprite node was always in the same position, this would
 For this reason offsets are introduced, which move the players sprite by a given amount for each animation, in order to make the player cycle through animations seemlessly
 
 When an animation is played the current position (this position is not absolute, is it relative to the main `en_player` node) of the `animate_sprite` node is set the `offset` value of the animation that is being played. When the next `animation` is played it is then set to the `offset` value of the next animation and so on
+
+# Hitboxes
+
+Attack hitboxes also defined as part of the player's animation data
+
+These are defined for each frame of the animation and are used to calculate whether attacks land or not
+
+It is important that the size of both the `Hitbox` and `Hitbox Offset` arrays are equal to number of frames in their animation
+
+The array index corresponds to the index of the frame that they hitbox and its offset will be used for (ex. frame 0 will use the hitbox and offset with index 0)
+
+Hitbox offsets are done from the sprite node's position and thus relative are effectively at `player position' + `sprite offset` + `hitbox offset`. Thus hitboxes and their offsets should be calculated relative to the sprite
