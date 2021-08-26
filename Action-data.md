@@ -1,3 +1,5 @@
+//Blurb about how to create and add actions to a player
+
 # Actions
 
 The following attributes are common to all actions:
