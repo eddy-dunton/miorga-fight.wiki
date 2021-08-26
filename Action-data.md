@@ -136,3 +136,45 @@ Whether the player's current action (assuming that this overlay was triggered fr
 This should be set to true for a feint
 
 (I'm not actually a this will work properly with this set to false, it may be removed in the future)
+
+# Parry
+
+The following attributes are specific to parries:
+
+**Frame start**
+
+The animation frame which the parry will be active from
+
+This is inclusive, if start is set to 1 then the parry will activate on the 2nd frame (which will have index 1)
+
+Note that animation frame indexes start at 0
+
+**Frame end**
+
+The animation frame which the parry will be stop being active on
+
+This is inclusive, if end is set to 5 then the parry will still be active on the 6th frame (which will have index 5)
+
+Note that animation frame indexes start at 0
+
+**Knockback**
+
+Amount of knockback caused to the attacker by a successful parry
+
+This number is doubled and then applied in px
+
+**Hitbox**
+
+Shape of the hitbox that this parry will use when it is active
+
+This hitbox (with offset applied) must overlap an active attack's hitbox in order to be successful
+
+**Hitbox offset**
+
+Offset of for the hitbox, this is relative to the position of the player's sprite, thus this action's animation's offset will also have to be taken into account
+
+The hitbox is effectively placed at: `player position + parry animation offset + hitbox offset`
+
+**Success Sound**
+
+Sound that is played when a parry is successful
